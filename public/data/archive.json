@@ -1,0 +1,190 @@
+{
+  "profile": {
+    "name": "Chalilaika Novikri",
+    "role": "Mahasiswa S1 Ilmu Komputer · Data Science Enthusiast · AI Enthusiast · Pengembang Kompetensi · Anggota HIMAKOM Unila",
+    "summary": "Rekam jejak proyek, kompetisi, organisasi, dan pengembangan kompetensi sejak Semester 1 di Ilmu Komputer Universitas Lampung.",
+    "location": "Bandar Lampung, Indonesia",
+    "email": "icalnov755@gmail.com",
+    "cvUrl": "#",
+    "socials": {
+      "github": "https://github.com/mahagacor777",
+      "Instagram": "https://www.instagram.com/siicalll07_/",
+        "youtube": "https://www.youtube.com/@Icalnov"
+    }
+  },
+  "items": [
+    {
+      "id": "sem1-peer-group-pemrograman-2025",
+      "title": "Pelatihan Peer Group — Dasar Pemrograman",
+      "semester": 1,
+      "period": "Oktober 2025",
+      "year": "2025",
+      "verificationNote": "Nama file sertifikat menampilkan Oktober 2026, sedangkan metadata rekam jejak mencatat Oktober 2025.",
+      "type": "organisasi",
+      "featured": false,
+      "role": "Peserta",
+      "organizationOrCourse": "Ilmu Komputer Universitas Lampung",
+      "stack": ["Dasar Pemrograman", "Logika Algoritma", "Kolaborasi"],
+      "summary": "Mengikuti pelatihan peer group sebagai bekal awal belajar dasar pemrograman di program studi Ilmu Komputer.",
+      "context": "Langkah awal di semester 1 untuk memperkuat fondasi logika dan sintaks pemrograman sebelum masuk ke mata kuliah praktikum yang lebih padat.",
+      "contributions": [
+        "Mengikuti seluruh rangkaian sesi pembelajaran dasar pemrograman bersama mentor dan rekan seangkatan.",
+        "Berlatih menyelesaikan soal logika pemrograman dasar secara kolaboratif."
+      ],
+      "outcome": "Memiliki bekal dasar pemrograman dan lebih siap mengikuti ritme perkuliahan di Ilmu Komputer.",
+      "media": {
+        "thumbnail": "img/certs/Peergroup oktober 2026.JPG",
+        "gallery": [],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    },
+    {
+      "id": "sem1-juara3-futsal-mipa-olympic-2025",
+      "title": "Juara 3 Futsal — MIPA Olympic 2025",
+      "semester": 1,
+      "period": "November 2025",
+      "year": "2025",
+      "type": "lomba",
+      "featured": true,
+      "role": "Pemain Tim",
+      "organizationOrCourse": "MIPA Olympic — FMIPA Unila",
+      "stack": ["Kerja Sama Tim", "Komunikasi", "Strategi Pertandingan"],
+      "summary": "Meraih Juara 3 pada kompetisi futsal MIPA Olympic bersama teman-teman di semester pertama.",
+      "context": "Kompetisi olahraga tingkat fakultas yang menguji kekompakan tim dan manajemen waktu di tengah jadwal kuliah semester 1.",
+      "contributions": [
+        "Berperan aktif dalam koordinasi permainan dan komunikasi tim selama turnamen.",
+        "Menjaga konsistensi dan sportivitas bersama rekan setim hingga berhasil meraih podium ketiga."
+      ],
+      "outcome": "Berhasil meraih Juara 3 Futsal MIPA Olympic 2025 sekaligus mempererat hubungan dengan teman satu angkatan.",
+      "media": {
+        "thumbnail": "img/certs/3rd place futsal MIPA olympic 2025 november 2025.jpg",
+        "gallery": [
+          
+        ],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    },
+    {
+      "id": "sem2-resmi-masuk-himakom-2026",
+      "title": "Resmi Masuk HIMAKOM Unila",
+      "semester": 2,
+      "period": "April 2026",
+      "year": "2026",
+      "type": "organisasi",
+      "featured": true,
+      "role": "Pengurus Baru",
+      "organizationOrCourse": "HIMAKOM Universitas Lampung",
+      "stack": ["Organisasi", "Komunikasi", "Adaptasi"],
+      "summary": "Mendaftar pada semester 2 dan resmi bergabung menjadi bagian dari keluarga besar HIMAKOM Unila pada April 2026.",
+      "context": "Memutuskan untuk terjun ke himpunan mahasiswa pada semester 2 guna melatih soft skill, kepemimpinan, serta memperluas relasi di jurusan Ilmu Komputer.",
+      "contributions": [
+        "Melewati seluruh tahapan pendaftaran hingga resmi diterima dan dilantik pada April 2026.",
+        "Mulai beradaptasi dengan budaya kerja dan lingkungan kepengurusan himpunan mahasiswa."
+      ],
+      "outcome": "Resmi tercatat sebagai pengurus HIMAKOM Unila dan membuka jalan untuk berkontribusi di tingkat jurusan.",
+      "media": {
+        "thumbnail": "img/certs/awal masuk himakom april 2026.JPG",
+        "gallery": [
+          
+        ],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    },
+    {
+      "id": "sem2-himakom-bidang-keilmuan-2026",
+      "title": "HIMAKOM Unila — Bidang Keilmuan",
+      "semester": 2,
+      "period": "Apr–Nov 2026",
+      "year": "2026",
+      "type": "organisasi",
+      "featured": true,
+      "role": "Anggota Bidang Keilmuan",
+      "organizationOrCourse": "HIMAKOM Universitas Lampung",
+      "stack": ["Manajemen Program Kerja", "Kolaborasi Tim", "Dokumentasi"],
+      "summary": "Ditempatkan di Bidang Keilmuan HIMAKOM Unila dan aktif mengikuti rangkaian kegiatan kepengurusan.",
+      "context": "Setelah resmi masuk HIMAKOM, saya bergabung di Bidang Keilmuan untuk mendukung pengembangan akademik dan kegiatan teknis mahasiswa Ilmu Komputer.",
+      "contributions": [
+        "Mengikuti seluruh rangkaian kegiatan kepengurusan dan program kerja di Bidang Keilmuan.",
+        "Berkolaborasi bersama sesama anggota bidang dalam koordinasi serta pelaksanaan agenda organisasi."
+      ],
+      "outcome": "Mengembangkan kemampuan kerja sama tim, koordinasi program kerja, dan manajemen waktu antara organisasi dan perkuliahan.",
+      "media": {
+        "thumbnail": "img/certs/Keilmuan himakom 2026 april 2026.jpg",
+        "gallery": [
+       
+        ],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    },
+    {
+      "id": "sem3-juara3-futsal-ilkom-2026",
+      "title": "Juara 3 Futsal — Kompetisi Olahraga Ilmu Komputer",
+      "semester": 3,
+      "period": "September 2026",
+      "year": "2026",
+      "type": "lomba",
+      "featured": true,
+      "role": "Pemain Tim",
+      "organizationOrCourse": "Kompetisi Olahraga Ilmu Komputer Unila",
+      "stack": ["Kerja Sama Tim", "Sportivitas", "Manajemen Waktu"],
+      "summary": "Tim futsal kembali berhasil meraih Juara 3 pada Kompetisi Olahraga Ilmu Komputer di semester 3.",
+      "context": "Ajang olahraga internal jurusan yang tetap diikuti di sela kesibukan perkuliahan semester 3 dan kepengurusan HIMAKOM.",
+      "contributions": [
+        "Berpartisipasi penuh dalam seluruh pertandingan bersama tim.",
+        "Menjaga ritme permainan dan kekompakan tim hingga finis di posisi ketiga."
+      ],
+      "outcome": "Mempertahankan konsistensi prestasi non-akademik dengan kembali membawa pulang Juara 3.",
+      "media": {
+        "thumbnail": "img/certs/3rd place futsal kokom 2026 september 2026.JPG",
+        "gallery": [
+      
+        ],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    },
+    {
+      "id": "sem3-demisioner-himakom-2026",
+      "title": "Demisioner HIMAKOM Unila — Puncak Kepengurusan",
+      "semester": 3,
+      "period": "Desember 2026",
+      "year": "2026",
+      "type": "organisasi",
+      "featured": true,
+      "role": "Pengurus Demisioner (Bidang Keilmuan)",
+      "organizationOrCourse": "HIMAKOM Universitas Lampung",
+      "stack": ["Kepemimpinan", "Evaluasi Program", "Manajemen Waktu"],
+      "summary": "Menyelesaikan seluruh rangkaian kepengurusan HIMAKOM Unila hingga resmi demisioner pada Desember 2026.",
+      "context": "Puncak dari perjalanan satu periode kepengurusan yang dimulai sejak April 2026 di Bidang Keilmuan.",
+      "contributions": [
+        "Menuntaskan rangkaian tanggung jawab dan kegiatan kepengurusan hingga akhir periode.",
+        "Resmi mengalami demisioner bersama jajaran pengurus lainnya pada Desember 2026."
+      ],
+      "outcome": "Menyelesaikan amanah organisasi secara penuh dengan pengalaman berharga di bidang keorganisasian dan kerja sama tim.",
+      "media": {
+        "thumbnail": "img/certs/Demisioner himakom 2026 desember.jpg",
+        "gallery": [
+          
+        ],
+        "videoUrl": "",
+        "repoUrl": "",
+        "demoUrl": "",
+        "proofUrl": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+/data/
+/img/
+/refrensi/
+.DS_Store
+*.local
+npm-debug.log*
